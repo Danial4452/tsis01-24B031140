@@ -1,0 +1,21 @@
+I'll build this as a clean single-page site. First, let me check the existing config files and find a suitable image.
+
+The project is currently the Room Availability Checker app. I'll build the personal site as the new app (replacing the React entry), keeping the old checker source files untouched since they're referenced by its tests. I'll create a translations module and the new App, then update the page title.
+
+Now let me fix a typo I introduced in the image URL and clean up the unused `navItems` line.
+
+Now let me verify everything builds and passes checks.
+
+The personal website is built and the production bundle compiles cleanly — typecheck, lint, and build all pass.
+
+## What I built
+
+A restrained, responsive single-page developer site for Danial Kozhakhmet with a clean slate-blue palette, generous whitespace, and subtle hover states. It replaces the previous Room Availability Checker as the app's landing page.
+
+**All 8 required sections** are present with their exact `data-section` attributes: intro, education (KBTU / ВТиПО, no grades or private IDs), subjects (the 7 listed coursework areas), activities, projects (all 4 named projects), plans, contact (GitHub `Danial4452` + placeholder email — no phone or address), and privacy (explicitly stating no tracking cookies or personal data).
+
+**Language switcher (KK / RU / EN)** appears on every view — as buttons in the desktop header and again inside the mobile menu (toggle button has `data-testid="menu"`; language buttons have `data-testid="lang-kk|ru|en"`). Switching updates `<html lang>` instantly and translates every heading, nav item, paragraph, list, project card, contact label, and the footer. All three languages are complete, natural translations — not machine-literal.
+
+**Accessibility & mobile:** proper `<meta charset>`, viewport meta, descriptive `<title>`, a skip link, semantic landmarks, and descriptive `alt` text on the hero image (sourced from Pexels). Layout uses a single-column stack on mobile that widens to a two-column hero and card grids on larger screens — no horizontal overflow at 375px since all sections use fluid widths with `px-4` gutters and `overflow-hidden` on the timeline-style elements.
+
+The old checker's source files and tests remain in the project untouched, so its test suite still runs — but the site itself is a pure static front end with no backend.
