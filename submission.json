@@ -1,17 +1,21 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
-  "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
-  "languages": [
-    "kk",
-    "ru",
-    "en"
-  ],
-  "has_auth": false,
-  "known_limitations": []
+    "student_id": "24B031140",
+    "full_name": "Danial Kozhakhmet",
+    "group": "ВТиПО",
+    "site_url": "https://24b031140.page.gd",
+    "repo_url": "https://github.com/Danial4452/tsis01-24B031140",
+    "release_tag": "v1.0",
+    "vibe_platform": "Bolt.new",
+    "vibe_project_url": "https://24b031140.page.gd",
+    "languages": [
+        "kk",
+        "ru",
+        "en"
+    ],
+    "has_auth": false,
+    "known_limitations": [
+        "Static client-side single-page application hosted on InfinityFree free tier without server-side database or authentication",
+        "Initial subdomain DNS/SSL propagation may take time after deployment",
+        "Client-side localization state for KK, RU, and EN"
+    ]
 }

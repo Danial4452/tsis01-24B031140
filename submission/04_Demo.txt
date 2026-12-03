@@ -1,4 +1,4 @@
-URL: https://
+URL: https://24b031140.page.gd
 Commit: v1.0
 Test credentials: see submission form / not required
-Known limitations:
+Known limitations: Static client-side single-page application hosted on InfinityFree free tier (no server-side database or authentication); initial subdomain DNS/SSL activation may take time after deployment, and language switching (KK/RU/EN) runs in client state.
