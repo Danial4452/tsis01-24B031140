@@ -1,10 +1,11 @@
-# Reflection (400-600 words)
+# Engineering Reflection — TSIS #01
 
-## From first prompt to launch
+Developing and deploying my personal website (`https://24b031140.page.gd`) for TSIS #01 was a practical exercise in combining AI-assisted prototyping with structured software engineering discipline. Rather than treating vibe-coding as a single-prompt shortcut, I approached the project through iterative refinement, explicit requirements, verifiable testing, and reproducible deployment.
 
-## What I verified
+In the first phase, using Bolt.new accelerated initial UI scaffolding and trilingual localization across Kazakh (`kk`), Russian (`ru`), and English (`en`). Defining clear functional and non-functional requirements upfront in `docs/requirements.csv` helped keep the scope focused: the site needed to present my academic profile as a third-year Computer Science (ВТиПО) student at KBTU in Almaty, highlight coursework and software development projects in TypeScript and Unity, and stay completely free of sensitive personal data such as student IDs, private phone numbers, or account credentials. Translating these expectations into concrete acceptance criteria made it straightforward to check whether each section behaved consistently when switching languages.
 
-## Remaining limitations
+At the same time, working with AI-generated output required careful verification and manual cleanup. When I exported the project archive from Bolt.new, it contained a Vite and React TypeScript source tree along with leftover template files and a peer-dependency version mismatch between `vitest` and `@vitest/ui`. Running `npm install` directly failed with an `ERESOLVE` error, which I resolved using `npm install --legacy-peer-deps` before executing `npm run build`. Inspecting the build output also reinforced why separating source development from deployment artifacts matters: InfinityFree expects static files inside `/htdocs`, so copying only the compiled `dist/index.html` and `dist/assets/` into `src/` kept the repository clean and prevented unused development files from reaching production. Similarly, catching macOS `.DS_Store` files early and ignoring them in `.gitignore` preserved a readable Git commit history.
 
-## Next improvement
+Deploying to a free hosting environment introduced real-world operational constraints, including subdomain setup, file manager uploads into `/htdocs`, and waiting for DNS and HTTPS availability. Testing the live site on both desktop and a narrow `375px` mobile viewport confirmed that the navigation bar collapsed properly into a mobile menu and that Kazakh, Russian, and English text remained readable without horizontal overflow.
 
+Overall, the most valuable takeaway from TSIS #01 is that AI tools generate code quickly, but engineering quality comes from traceability—linking requirements, architecture diagrams, test cases, and deployment evidence into a single auditable repository. If I extend this website in future iterations, I plan to add live project demo links, automated Lighthouse and accessibility checks in CI, and richer interactive showcases for my university software and game development work.
