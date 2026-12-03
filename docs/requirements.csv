@@ -1,1 +1,27 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Display hero section with full name Danial Kozhakhmet, KBTU specialty (ВТиПО), and short developer summary",Must,1
+FR-02,FR,,"Provide top navigation bar linking to About, Education, Coursework, Activities, Projects, Plans, and Contact sections",Must,1
+FR-03,FR,,"Support instant trilingual UI switching between Kazakh (KK), Russian (RU), and English (EN) without page reload",Must,1
+FR-04,FR,,"Display Education section detailing KBTU Bachelor's program in Computing Technology & Software (ВТиПО) and secondary school background",Must,1
+FR-05,FR,,"Display Coursework & Learning Portfolio section listing completed and current university subjects",Should,1
+FR-06,FR,,"Display Activities and Projects sections showcasing practical software development experience (TypeScript, Unity)",Should,1
+FR-07,FR,,"Display Plans section outlining goals for internships and collaborative team projects",Could,2
+FR-08,FR,,"Provide collapsible mobile navigation menu on narrow viewports (375px)",Must,2
+NFR-01,NFR,,"Serve static production build over HTTPS on InfinityFree subdomain (https://24b031140.page.gd)",Must,2
+NFR-02,NFR,,"Ensure responsive layout without horizontal scrolling at 375px mobile viewport width",Must,2
+NFR-03,NFR,,"Exclude sensitive personal data (student ID numbers, home address, phone numbers, credentials)",Must,1
+NFR-04,NFR,,"Render initial page content cleanly with static Vite-bundled HTML, CSS, and JS assets",Should,2
+NFR-05,NFR,,"Maintain semantic section landmarks and clean test selectors across all languages",Should,1
+NFR-06,NFR,,"Ensure consistent typography and readable contrast across KK, RU, and EN locales",Should,1
+US-01,US,,"As a KBTU instructor, I want to view the student's academic profile and coursework so that I can evaluate TSIS #01 deliverables",Must,1
+US-02,US,,"As a recruiter, I want to read about Danial's software projects and internship goals in English so that I can assess fit for junior roles",Must,1
+US-03,US,,"As a Kazakh-speaking visitor, I want to switch the site language to KK so that I can read all sections in my native language",Must,1
+US-04,US,,"As a Russian-speaking peer, I want to switch the site language to RU so that I can review projects and contact details comfortably",Must,1
+US-05,US,,"As a mobile user on a 375px screen, I want to open the hamburger menu so that I can jump to any section without layout overflow",Must,2
+US-06,US,,"As a site visitor, I want the website to load securely via HTTPS so that my browser does not show security warnings",Must,2
+AC-01,AC,FR-01,"Hero block renders name, KBTU Almaty affiliation, and intro paragraph on initial load",Must,1
+AC-02,AC,FR-03,"Clicking KK, RU, or EN updates all headings, navigation items, and body text immediately with zero console errors",Must,1
+AC-03,AC,FR-08,"At 375px viewport width, desktop nav collapses into a working toggle button and all cards stack vertically",Must,2
+AC-04,AC,NFR-01,"Opening https://24b031140.page.gd returns HTTP 200 with valid TLS certificate and loads CSS/JS bundles",Must,2
+AC-05,AC,NFR-03,"Manual audit of index.html and JS bundle confirms zero private phone numbers, IDs, or passwords",Must,1
+AC-06,AC,US-02,"Switching to EN displays Education, Coursework, Projects, and Plans clearly for external reviewers",Should,1
