@@ -1,0 +1,7 @@
+flowchart TD
+    User[Visitor Browser\nDesktop & Mobile 375px] -->|HTTPS GET| Hosting[InfinityFree Hosting\nhttps://24b031140.page.gd/htdocs]
+    Hosting --> HTML[index.html]
+    Hosting --> CSS[assets/index.css\nTailwind Responsive Styles]
+    Hosting --> JS[assets/index.js\nReact + TypeScript Bundle]
+    JS --> I18N[Client-Side Localization\nKK / RU / EN State]
+    JS --> UI[Page Sections\nHero, Education, Coursework, Activities, Projects, Plans, Contact]

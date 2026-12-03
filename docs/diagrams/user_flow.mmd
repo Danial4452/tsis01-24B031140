@@ -1,0 +1,10 @@
+flowchart LR
+    Start([Open https://24b031140.page.gd]) --> Load[Render Hero & Top Navbar]
+    Load --> Lang{Select Language?}
+    Lang -->|KK / RU / EN| Switch[Update UI Strings Instantly]
+    Lang -->|Keep Default| Nav{Viewport Width?}
+    Switch --> Nav
+    Nav -->|Desktop >= 768px| TopLinks[Click Top Section Links]
+    Nav -->|Mobile 375px| Burger[Open Hamburger Menu]
+    TopLinks --> Read[Read Education, Coursework, Projects, Plans & Contact]
+    Burger --> Read
