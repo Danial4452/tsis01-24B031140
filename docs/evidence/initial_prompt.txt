@@ -1,0 +1,24 @@
+Build a clean, restrained, responsive personal developer website for Danial Kozhakhmet (KBTU CS / ВТиПО student in Almaty) using semantic HTML, clean CSS/Tailwind, and vanilla JavaScript (no backend required).
+
+Strict technical and testing requirements:
+1. Language switcher available on every main page / view:
+   - Buttons with exact attributes: data-testid="lang-kk", data-testid="lang-ru", data-testid="lang-en".
+   - If inside a mobile menu, the toggle button must have data-testid="menu".
+   - Clicking a language button must update <html lang="kk" | "ru" | "en"> and translate all visible UI labels, navigation, headings, descriptions, and footer text.
+2. Content sections must use exact <section data-section="..."> attributes for these sections:
+   - data-section="intro" (concise introduction and role)
+   - data-section="education" (KBTU, ВТиПО major, previous high school — keep it general/safe without private IDs or grades)
+   - data-section="subjects" (completed/current university coursework & learning portfolio: Computer Science, Web Development with TypeScript/Angular/Django, OOP in Java, Operating Systems & C, Databases & SQL, Differential Equations, Electrical Engineering)
+   - data-section="activities" (football, stand-up comedy writing, chess, football/gaming interests)
+   - data-section="projects" (selected projects: Smart Campus Room Availability Checker in TypeScript, LegitCheckProject full-stack web app, 2D/3D Unity 6 game projects, Java University Management System)
+   - data-section="plans" (future career and engineering plans)
+   - data-section="contact" (safe contact links: GitHub Danial4452, email placeholder/link without phone number or home address)
+   - data-section="privacy" (short privacy statement noting no tracking cookies/private personal data exposed)
+3. Accessibility & mobile layout:
+   - Include <meta charset="utf-8">, <meta name="viewport" content="width=device-width, initial-scale=1.0">, and a clear <title>.
+   - Every <img> must have descriptive alt text.
+   - Zero horizontal overflow at 375px viewport width.
+   - Do not include fake login walls, phone numbers, home addresses, grades, or document scans.
+
+Provide complete, natural, accurate translations in Kazakh (kk), Russian (ru), and English (en) across all sections.
+
